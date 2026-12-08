@@ -65,7 +65,7 @@ lede: Started as Mountain Lovers with 26 members, renamed The Nature Lovers in 1
 | 1989 | Tansa Sanctuary (Leader: Gopal Patil) |
 | 1993 | Bhimashankar Sanctuary (Leader: Gopal Patil) |
 | 1990 | Borivali National Park (Leader: Vinayak Vaidya) |
-| 1999 | Borivali Natioanl Park (Leader: Vinayak Vaidya & Deepak Devrukhkar) |
+| 1999 | Borivali Natioanl Park (Leader: Vinayak Vaidya & Deepak Deorukhakar) |
 | 2000 | Sahas 2000: Borivali National Park (Vinayak Vaidya & Naredra Jadhav) |
 | 2001 | Panvel, Dist Raigad (Leader: Nitin Jadhav) |
 | 2004 | Vangani, Dist Raigad |
